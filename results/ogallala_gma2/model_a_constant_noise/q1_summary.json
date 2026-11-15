@@ -1,0 +1,32 @@
+{
+  "baseline_winter": 2021,
+  "latest_winter": 2026,
+  "grid_points": 2004,
+  "gma2": {
+    "unit": "GMA 2",
+    "grid_points": 2004,
+    "mean_ft": 2.9541093018196407,
+    "q05_ft": 2.8138178387400474,
+    "q95_ft": 3.0967981315278776,
+    "path_ft": 4.0,
+    "p_at_or_below_path": 1.0,
+    "call": "on path"
+  },
+  "dfc_2016_sensitivity": {
+    "baseline_winter": 2013,
+    "winter": 2026,
+    "mean_ft": 7.0358103105366405,
+    "q05_ft": 6.724093163824025,
+    "q95_ft": 7.334998756817423,
+    "path_low_ft": 5.155172413793103,
+    "path_high_ft": 6.051724137931035,
+    "p_at_or_below_low": 0.0,
+    "p_at_or_below_high": 0.0
+  },
+  "decisive_rule": "P(on path) < 0.10 or > 0.90",
+  "rate_gma2_mean_ft_yr": 0.6640724351866589,
+  "rate_gma2_q05_q95": [
+    0.6425107324173406,
+    0.6856144513753789
+  ]
+}

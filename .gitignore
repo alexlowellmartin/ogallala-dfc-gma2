@@ -1,0 +1,21 @@
+# environment
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# downloads and caches (TWDB files, boundaries, elevation raster; fetched on first use)
+data/raw/
+data/cache/
+
+# editor files
+.vscode/
+.idea/
+
+# posterior draws: only the two full-data fits are tracked (validation fits are regenerated)
+models/*/*.npz
+models/*/model_a/*.npz
+!models/ogallala_gma2/ogallala_gma2_trend_full.npz
+!models/ogallala_gma2/model_a/ogallala_gma2_trend_full.npz

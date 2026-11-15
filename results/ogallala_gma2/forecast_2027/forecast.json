@@ -1,0 +1,42 @@
+{
+  "target_winter": 2027,
+  "target_months": "December 2026 to March 2027",
+  "issued": "2026-11-14",
+  "data_through": "2026-03-30",
+  "fits": "full-data fits, winters 2000-2026 (model A archived, model B primary)",
+  "wells_forecast": 1923,
+  "wells_rule": "last reading in winters 2023-2026",
+  "draws_per_forecast": 400,
+  "forecasts": [
+    "model_a",
+    "model_b",
+    "per-well trend (own residual SD, t)",
+    "per-well trend (pooled residual SD, normal)",
+    "last value (random walk)",
+    "last value + mean annual change"
+  ],
+  "draws_sha256": "e7620cdc363d6722db3be0635e067821e39ce19059f7bfae67de4bcf57920071",
+  "gma2": {
+    "baseline_winter": 2021,
+    "dfc_path_ft": 4.800000000000001,
+    "model_a": {
+      "drawdown_ft_mean": 3.526716828415278,
+      "drawdown_ft_q05": 2.578491304402221,
+      "drawdown_ft_q95": 4.436041228281597,
+      "p_at_or_below_path": 0.9925,
+      "change_2026_2027_ft_mean": -0.5679309795949616,
+      "change_2026_2027_ft_q05": -1.4315279892956332,
+      "change_2026_2027_ft_q95": 0.2643086796338383
+    },
+    "model_b": {
+      "drawdown_ft_mean": 3.541723106968968,
+      "drawdown_ft_q05": 2.597535150272745,
+      "drawdown_ft_q95": 4.47842271248386,
+      "p_at_or_below_path": 0.9875,
+      "change_2026_2027_ft_mean": -0.5514788831291794,
+      "change_2026_2027_ft_q05": -1.4898080491119592,
+      "change_2026_2027_ft_q95": 0.3992570783909821
+    }
+  },
+  "scoring_rules": "1. Score: CRPS of the elevation (ft), averaged over wells; 90% interval coverage.\n2. Model B is better than model A if its mean CRPS is lower by more than two standard\n   errors of the paired per-well difference; worse if higher by more than two; otherwise\n   a tie.\n3. Each model passes against the baselines if its CRPS is at least 10% below the best\n   baseline's and its 90% coverage is in 0.85-0.95 (the V1 criteria).\n4. GMA-wide: the 90% interval of each model's 2021-2027 forecast is compared with the\n   2021-2027 estimate from a refit of model B that includes winter 2027 (reported, no pass\n   mark, because that estimate is itself a model output)."
+}

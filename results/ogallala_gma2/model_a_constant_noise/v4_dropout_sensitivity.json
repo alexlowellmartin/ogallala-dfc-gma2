@@ -1,0 +1,12 @@
+{
+  "wells_imputed": 182,
+  "rows_added": 1710,
+  "unit": "GMA 2 (dropouts imputed)",
+  "grid_points": 2004,
+  "mean_ft": 3.1981736337677855,
+  "q05_ft": 3.065078206624848,
+  "q95_ft": 3.3348972493297016,
+  "path_ft": 4.0,
+  "p_at_or_below_path": 1.0,
+  "call": "on path"
+}

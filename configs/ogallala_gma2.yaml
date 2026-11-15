@@ -1,0 +1,83 @@
+# Ogallala and Edwards-Trinity (High Plains) aquifers in Groundwater Management Area 2
+# (Southern High Plains, Texas): well-by-winter panel, 2000 to 2026. See study/DESIGN.md.
+name: ogallala_gma2
+title: "Ogallala and Edwards-Trinity (High Plains), GMA 2, winters 2000-2026"
+crs: EPSG:5070            # CONUS Albers, meters
+
+dataset:
+  gma: 2
+  aquifers:                # exact values of the TWDB `Aquifer` field
+    - Ogallala
+    - Edwards-Trinity (High Plains)
+    - Ogallala/Edwards-Trinity (High Plains)
+  aquifer_filters: [ogallala, "edwards-trinity (high plains)"]   # substring pre-filters
+  statuses: [Publishable]
+  winter_months: [12, 1, 2, 3]
+  years: [2000, 2026]
+  max_within_winter_range_ft: 15
+  max_lse_dem_diff_ft: 50
+  # Ground elevations are checked against a 500 m USGS 3DEP raster, downloaded once to
+  # data/cache/ogallala_gma2_dem.tif. The committed panel was built with a raster at the
+  # same resolution covering the whole Texas Ogallala; a fresh download covers the GMA 2
+  # wells, so a handful of wells near the 50 ft limit could fall on the other side.
+  temporal_outlier: {window: 2, k: 6, min_ft: 10}
+  min_winters: 3
+
+# Desired future condition (proposed March 25, 2026; Scenario 23): GMA 2-wide average drawdown
+# from 2020, by decade (GMA 2 explanatory report, 2026 draft 1, Table 1).
+dfc:
+  baseline_winter: 2021    # winter 2021 = December 2020 to March 2021 = end-2020 conditions
+  path_ft: {2020: 0, 2030: 8, 2040: 13, 2050: 17, 2060: 20, 2070: 21, 2080: 23}
+  # Simulated average drawdown from 2020 to 2030 by county (same table), all HPAS active cells.
+  county_2030_ft: {Andrews: 1, Bailey: 5, Borden: 1, Briscoe: 4, Castro: 19, Cochran: 5,
+                   Crosby: 13, Dawson: 5, Deaf Smith: 8, Floyd: 10, Gaines: 8, Garza: 3,
+                   Hale: 18, Hockley: 6, Howard: 2, Lamb: 13, Lubbock: 7, Lynn: 4, Martin: 4,
+                   Parmer: 11, Swisher: 9, Terry: 5, Yoakum: 5}
+  # 2016 DFC (Scenario 16): 23 to 27 ft from end-2012 to 2070; no decadal table extracted, so
+  # the sensitivity check uses a constant pace (an assumption, labelled as such).
+  dfc_2016: {baseline_winter: 2013, end_year: 2070, low_ft: 23, high_ft: 27}
+  decline_threshold_ft_per_yr: 1.0   # Q2: P(decline faster than this)
+  grid_m: 5000
+
+trend:                     # src/aquifer_monitoring/trend.py
+  m_rate: 20               # basis functions per axis, decline-rate field (length scale ~24 km)
+  m_anom: 12               # basis functions per axis, year anomalies (length scale ~40 km)
+  draws: 500
+  tune: 500
+  chains: 4
+  cores: 2                 # chains run in parallel (memory)
+  seed: 0
+  max_gap: 4               # changes over gaps of up to 4 winters
+  noise: varying           # noise multiplier by year (random walk) and district; "constant" = model A
+
+validation:
+  forward_split: 2019      # V1: fit winters <= 2019, predict 2020-2026
+  forward_extra: {split: 2013, end: 2019}   # V1b: fit <= 2013, predict 2014-2019
+  pred_draws: 500          # posterior draws used for predictive scores
+  block_m: 50000           # V2: spatial blocks
+  block_folds: 5
+  cv_trend: {draws: 300, tune: 400}
+  dropout:                 # V4: wells that stopped after a falling trend (possibly dry)
+    first_last: 2010       # last measured in or after this winter ...
+    min_gap_winters: 3     # ... and at least this many winters before the latest one
+    min_winters: 8
+    min_decline_ft_yr: 0.5
+
+replay:                    # V5, src/aquifer_monitoring/replay.py
+  start: 2006              # winters before this are given to every strategy in full
+  m_rate: 12               # smaller bases than the MCMC model (surrogate size)
+  m_anom: 6
+  budgets: [100, 200, 400, 800]
+  strategies: [random, fixed_balanced, longest_records, greedy]
+  replicates: 10
+  unavailable_frac: 0.1    # wells unavailable in a given winter (access, equipment)
+  seed: 0
+  max_abs_error_ft: 1.0    # "sufficient" budget criteria (study/DESIGN.md)
+  max_sd_ratio: 1.5
+  min_call_agreement: 0.95
+
+cross_check:               # V3: HPWD news releases, average change of its observation wells
+  hpwd_mean_change_ft:     # winter -> ft (negative = fall); HPWD's network, not this panel
+    2018: -0.16            # hpwd.org, April 10 2018 release
+    2020: -0.62            # hpwd.org, April 17 2020 release
+    2021: -1.33            # hpwd.org, March 29 2021 release

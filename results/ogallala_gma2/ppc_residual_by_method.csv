@@ -1,0 +1,14 @@
+period,methods,n,iqr
+2001-2013,Electric Line / Electric Line,1080,1.8567081352999764
+2001-2013,Electric Line / Steel Tape,390,1.6834021217133566
+2001-2013,Recorder (Float or Transducer) / Recorder (Float or Transducer),122,1.6714242481597688
+2001-2013,Steel Tape / Electric Line,643,2.112714879317293
+2001-2013,Steel Tape / Steel Tape,18231,1.5361146179317455
+2014-2019,Electric Line / Electric Line,6183,0.953202029456055
+2014-2019,Electric Line / Steel Tape,239,0.9438523773654748
+2014-2019,Steel Tape / Electric Line,1461,1.1666922238378503
+2014-2019,Steel Tape / Steel Tape,2162,1.434316929252029
+2020-2026,Electric Line / Electric Line,10435,0.8279700973070283
+2020-2026,Electric Line / Steel Tape,112,1.2683937477258271
+2020-2026,Steel Tape / Electric Line,144,1.0285172398996498
+2020-2026,Steel Tape / Steel Tape,825,1.8749745386533054

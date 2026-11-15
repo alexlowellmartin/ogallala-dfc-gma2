@@ -1,0 +1,6 @@
+model,n,crps,mae,cover_50,cover_90
+Bayesian spatio-temporal model,11392,2.0154,2.6077,0.6213,0.92
+"per-well trend (own residual SD, t)",11392,2.895,3.7939,0.3169,0.6844
+"per-well trend (pooled residual SD, normal)",11392,3.0186,3.7955,0.4867,0.771
+last value (random walk),11392,2.8847,3.7558,0.6081,0.8785
+last value + mean annual change,11392,2.2903,2.9682,0.7144,0.9368

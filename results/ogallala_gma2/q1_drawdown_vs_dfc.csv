@@ -1,0 +1,25 @@
+unit,grid_points,mean_ft,q05_ft,q95_ft,path_ft,p_at_or_below_path,call,wells
+GMA 2,2004,2.977,2.844,3.113,4.0,1.0,on path,2669
+Andrews,127,0.519,-0.282,1.294,0.5,0.476,undetermined,45
+Bailey,86,2.313,1.896,2.73,2.5,0.763,undetermined,146
+Borden,12,1.646,0.185,3.157,0.5,0.104,undetermined,4
+Briscoe,44,0.731,-0.181,1.674,2.0,0.988,on path,29
+Castro,95,7.253,6.856,7.647,9.5,1.0,on path,138
+Cochran,76,2.744,2.254,3.221,2.5,0.204,undetermined,118
+Crosby,70,1.672,1.197,2.152,6.5,1.0,on path,108
+Dawson,92,2.605,2.112,3.092,2.5,0.37,undetermined,224
+Deaf Smith,150,2.199,1.739,2.655,4.0,1.0,on path,152
+Floyd,92,2.358,1.947,2.769,5.0,1.0,on path,135
+Gaines,153,4.307,3.838,4.766,4.0,0.132,undetermined,190
+Garza,16,2.285,0.778,3.766,1.5,0.2,undetermined,8
+Hale,106,4.748,4.376,5.082,9.0,1.0,on path,162
+Hockley,99,1.621,1.244,1.974,3.0,1.0,on path,126
+Howard,56,1.783,0.62,2.954,1.0,0.132,undetermined,33
+Lamb,103,5.087,4.707,5.457,6.5,1.0,on path,165
+Lubbock,91,1.639,1.291,1.996,3.5,1.0,on path,182
+Lynn,90,3.223,2.713,3.732,2.0,0.0,off path,115
+Martin,88,2.929,2.169,3.723,2.0,0.026,off path,80
+Parmer,90,5.606,5.189,6.026,5.5,0.326,undetermined,138
+Swisher,90,1.139,0.681,1.583,4.5,1.0,on path,103
+Terry,91,3.384,2.964,3.806,2.5,0.0,off path,175
+Yoakum,87,2.907,2.385,3.458,2.5,0.112,undetermined,92

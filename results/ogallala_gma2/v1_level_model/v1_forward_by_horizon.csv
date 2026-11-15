@@ -1,0 +1,36 @@
+model,years_ahead,n,crps,cover_90
+Bayesian spatio-temporal model,1,1755,2.0108,0.8433
+Bayesian spatio-temporal model,2,1695,2.2991,0.7923
+Bayesian spatio-temporal model,3,1655,2.7064,0.7239
+Bayesian spatio-temporal model,4,1593,3.1417,0.6755
+Bayesian spatio-temporal model,5,1607,3.4887,0.6584
+Bayesian spatio-temporal model,6,1624,4.1528,0.5973
+Bayesian spatio-temporal model,7,1463,4.6045,0.5619
+"per-well trend (own residual SD, t)",1,1755,1.6704,0.8775
+"per-well trend (own residual SD, t)",2,1695,2.0119,0.8
+"per-well trend (own residual SD, t)",3,1655,2.4532,0.7366
+"per-well trend (own residual SD, t)",4,1593,2.8883,0.6554
+"per-well trend (own residual SD, t)",5,1607,3.2503,0.6173
+"per-well trend (own residual SD, t)",6,1624,3.8984,0.5548
+"per-well trend (own residual SD, t)",7,1463,4.3832,0.5256
+"per-well trend (pooled residual SD, normal)",1,1755,1.8337,0.8929
+"per-well trend (pooled residual SD, normal)",2,1695,2.1636,0.846
+"per-well trend (pooled residual SD, normal)",3,1655,2.5841,0.8042
+"per-well trend (pooled residual SD, normal)",4,1593,2.9962,0.7615
+"per-well trend (pooled residual SD, normal)",5,1607,3.3687,0.7355
+"per-well trend (pooled residual SD, normal)",6,1624,3.9972,0.6823
+"per-well trend (pooled residual SD, normal)",7,1463,4.4856,0.6514
+last value (random walk),1,1755,1.0663,0.9601
+last value (random walk),2,1695,1.9056,0.8997
+last value (random walk),3,1655,2.4216,0.8894
+last value (random walk),4,1593,2.9654,0.8732
+last value (random walk),5,1607,3.5258,0.8587
+last value (random walk),6,1624,4.1259,0.8344
+last value (random walk),7,1463,4.5545,0.8264
+last value + mean annual change,1,1755,1.0254,0.9635
+last value + mean annual change,2,1695,1.5746,0.9445
+last value + mean annual change,3,1655,1.9932,0.9378
+last value + mean annual change,4,1593,2.4055,0.9347
+last value + mean annual change,5,1607,2.7062,0.9278
+last value + mean annual change,6,1624,3.108,0.9261
+last value + mean annual change,7,1463,3.4695,0.92

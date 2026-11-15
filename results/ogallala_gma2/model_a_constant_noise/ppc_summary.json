@@ -1,0 +1,395 @@
+{
+  "n_changes": 45101,
+  "draws": 400,
+  "loo": {
+    "elpd_loo": -84928.5423446125,
+    "se": 268.5486515146723,
+    "p_loo": 3464.623003691202,
+    "elpd_per_change": -1.8830744849252234,
+    "pareto_k_gt_0.7": 1,
+    "pareto_k_gt_1": 0,
+    "n": 45101
+  },
+  "q1_winters_mean_residual_ft": {
+    "2022": -0.0232,
+    "2023": 0.008,
+    "2024": -0.0231,
+    "2025": 0.0171,
+    "2026": 0.0247
+  },
+  "q1_winters_mean_residual_sum_ft": 0.003455131495199097,
+  "coverage": {
+    "cover50": 0.5541783995920267,
+    "cover90": 0.8949690694219641
+  },
+  "pit_hist_density": [
+    1.086,
+    0.968,
+    0.826,
+    0.823,
+    0.819,
+    0.894,
+    0.981,
+    1.117,
+    1.214,
+    1.289,
+    1.263,
+    1.192,
+    1.164,
+    1.001,
+    0.968,
+    0.865,
+    0.856,
+    0.804,
+    0.855,
+    1.015
+  ],
+  "n_statistics": 62,
+  "n_extreme_p": 43,
+  "extreme": [
+    {
+      "statistic": "median_2001",
+      "observed": -0.935,
+      "rep_q05": -1.164,
+      "rep_median": -1.081,
+      "rep_q95": -1.007,
+      "p_value": 0.002
+    },
+    {
+      "statistic": "iqr_2001",
+      "observed": 2.467,
+      "rep_q05": 1.847,
+      "rep_median": 1.941,
+      "rep_q95": 2.054,
+      "p_value": 0.0
+    },
+    {
+      "statistic": "iqr_2002",
+      "observed": 2.157,
+      "rep_q05": 1.846,
+      "rep_median": 1.942,
+      "rep_q95": 2.047,
+      "p_value": 0.0
+    },
+    {
+      "statistic": "median_2003",
+      "observed": -0.86,
+      "rep_q05": -1.035,
+      "rep_median": -0.961,
+      "rep_q95": -0.892,
+      "p_value": 0.01
+    },
+    {
+      "statistic": "iqr_2003",
+      "observed": 2.07,
+      "rep_q05": 1.831,
+      "rep_median": 1.929,
+      "rep_q95": 2.026,
+      "p_value": 0.008
+    },
+    {
+      "statistic": "iqr_2004",
+      "observed": 2.24,
+      "rep_q05": 1.838,
+      "rep_median": 1.935,
+      "rep_q95": 2.044,
+      "p_value": 0.0
+    },
+    {
+      "statistic": "median_2005",
+      "observed": 0.43,
+      "rep_q05": 0.238,
+      "rep_median": 0.312,
+      "rep_q95": 0.377,
+      "p_value": 0.0
+    },
+    {
+      "statistic": "iqr_2005",
+      "observed": 2.24,
+      "rep_q05": 1.726,
+      "rep_median": 1.823,
+      "rep_q95": 1.93,
+      "p_value": 0.0
+    },
+    {
+      "statistic": "iqr_2006",
+      "observed": 2.07,
+      "rep_q05": 1.73,
+      "rep_median": 1.834,
+      "rep_q95": 1.929,
+      "p_value": 0.0
+    },
+    {
+      "statistic": "iqr_2008",
+      "observed": 1.987,
+      "rep_q05": 2.063,
+      "rep_median": 2.173,
+      "rep_q95": 2.289,
+      "p_value": 0.998
+    },
+    {
+      "statistic": "median_2009",
+      "observed": -0.75,
+      "rep_q05": -0.983,
+      "rep_median": -0.899,
+      "rep_q95": -0.821,
+      "p_value": 0.008
+    },
+    {
+      "statistic": "iqr_2011",
+      "observed": 1.9,
+      "rep_q05": 1.98,
+      "rep_median": 2.09,
+      "rep_q95": 2.209,
+      "p_value": 0.998
+    },
+    {
+      "statistic": "iqr_2012",
+      "observed": 3.31,
+      "rep_q05": 2.083,
+      "rep_median": 2.221,
+      "rep_q95": 2.36,
+      "p_value": 0.0
+    },
+    {
+      "statistic": "median_2013",
+      "observed": -1.2,
+      "rep_q05": -1.424,
+      "rep_median": -1.344,
+      "rep_q95": -1.26,
+      "p_value": 0.008
+    },
+    {
+      "statistic": "iqr_2013",
+      "observed": 2.39,
+      "rep_q05": 2.001,
+      "rep_median": 2.13,
+      "rep_q95": 2.271,
+      "p_value": 0.0
+    },
+    {
+      "statistic": "median_2014",
+      "observed": -0.86,
+      "rep_q05": -1.094,
+      "rep_median": -1.016,
+      "rep_q95": -0.949,
+      "p_value": 0.0
+    },
+    {
+      "statistic": "median_2015",
+      "observed": -0.46,
+      "rep_q05": -0.639,
+      "rep_median": -0.564,
+      "rep_q95": -0.486,
+      "p_value": 0.015
+    },
+    {
+      "statistic": "iqr_2015",
+      "observed": 1.48,
+      "rep_q05": 1.819,
+      "rep_median": 1.9,
+      "rep_q95": 2.0,
+      "p_value": 1.0
+    },
+    {
+      "statistic": "iqr_2016",
+      "observed": 1.772,
+      "rep_q05": 1.985,
+      "rep_median": 2.099,
+      "rep_q95": 2.204,
+      "p_value": 1.0
+    },
+    {
+      "statistic": "iqr_2017",
+      "observed": 1.565,
+      "rep_q05": 1.987,
+      "rep_median": 2.082,
+      "rep_q95": 2.198,
+      "p_value": 1.0
+    },
+    {
+      "statistic": "median_2018",
+      "observed": -0.25,
+      "rep_q05": -0.412,
+      "rep_median": -0.338,
+      "rep_q95": -0.264,
+      "p_value": 0.02
+    },
+    {
+      "statistic": "iqr_2018",
+      "observed": 1.46,
+      "rep_q05": 1.835,
+      "rep_median": 1.937,
+      "rep_q95": 2.053,
+      "p_value": 1.0
+    },
+    {
+      "statistic": "median_2019",
+      "observed": -0.68,
+      "rep_q05": -0.868,
+      "rep_median": -0.792,
+      "rep_q95": -0.72,
+      "p_value": 0.005
+    },
+    {
+      "statistic": "iqr_2019",
+      "observed": 1.62,
+      "rep_q05": 1.773,
+      "rep_median": 1.867,
+      "rep_q95": 1.974,
+      "p_value": 1.0
+    },
+    {
+      "statistic": "iqr_2020",
+      "observed": 1.17,
+      "rep_q05": 1.729,
+      "rep_median": 1.808,
+      "rep_q95": 1.894,
+      "p_value": 1.0
+    },
+    {
+      "statistic": "median_2021",
+      "observed": -1.0,
+      "rep_q05": -1.179,
+      "rep_median": -1.111,
+      "rep_q95": -1.038,
+      "p_value": 0.002
+    },
+    {
+      "statistic": "iqr_2021",
+      "observed": 1.758,
+      "rep_q05": 1.8,
+      "rep_median": 1.899,
+      "rep_q95": 2.0,
+      "p_value": 0.998
+    },
+    {
+      "statistic": "median_2022",
+      "observed": -0.35,
+      "rep_q05": -0.519,
+      "rep_median": -0.448,
+      "rep_q95": -0.377,
+      "p_value": 0.018
+    },
+    {
+      "statistic": "iqr_2022",
+      "observed": 1.18,
+      "rep_q05": 1.732,
+      "rep_median": 1.828,
+      "rep_q95": 1.92,
+      "p_value": 1.0
+    },
+    {
+      "statistic": "median_2023",
+      "observed": -0.47,
+      "rep_q05": -0.673,
+      "rep_median": -0.599,
+      "rep_q95": -0.531,
+      "p_value": 0.0
+    },
+    {
+      "statistic": "iqr_2023",
+      "observed": 1.36,
+      "rep_q05": 1.699,
+      "rep_median": 1.79,
+      "rep_q95": 1.893,
+      "p_value": 1.0
+    },
+    {
+      "statistic": "median_2024",
+      "observed": -0.65,
+      "rep_q05": -0.848,
+      "rep_median": -0.782,
+      "rep_q95": -0.71,
+      "p_value": 0.0
+    },
+    {
+      "statistic": "iqr_2024",
+      "observed": 1.32,
+      "rep_q05": 1.685,
+      "rep_median": 1.772,
+      "rep_q95": 1.869,
+      "p_value": 1.0
+    },
+    {
+      "statistic": "median_2025",
+      "observed": -0.49,
+      "rep_q05": -0.72,
+      "rep_median": -0.642,
+      "rep_q95": -0.576,
+      "p_value": 0.0
+    },
+    {
+      "statistic": "iqr_2025",
+      "observed": 1.17,
+      "rep_q05": 1.779,
+      "rep_median": 1.882,
+      "rep_q95": 1.97,
+      "p_value": 1.0
+    },
+    {
+      "statistic": "median_2026",
+      "observed": -0.36,
+      "rep_q05": -0.54,
+      "rep_median": -0.467,
+      "rep_q95": -0.394,
+      "p_value": 0.002
+    },
+    {
+      "statistic": "iqr_2026",
+      "observed": 1.24,
+      "rep_q05": 1.716,
+      "rep_median": 1.822,
+      "rep_q95": 1.921,
+      "p_value": 1.0
+    },
+    {
+      "statistic": "q05",
+      "observed": -4.78,
+      "rep_q05": -4.348,
+      "rep_median": -4.287,
+      "rep_q95": -4.22,
+      "p_value": 1.0
+    },
+    {
+      "statistic": "q25",
+      "observed": -1.7,
+      "rep_q05": -1.838,
+      "rep_median": -1.817,
+      "rep_q95": -1.797,
+      "p_value": 0.0
+    },
+    {
+      "statistic": "q50",
+      "observed": -0.57,
+      "rep_q05": -0.725,
+      "rep_median": -0.709,
+      "rep_q95": -0.695,
+      "p_value": 0.0
+    },
+    {
+      "statistic": "q75",
+      "observed": 0.16,
+      "rep_q05": 0.283,
+      "rep_median": 0.301,
+      "rep_q95": 0.318,
+      "p_value": 1.0
+    },
+    {
+      "statistic": "share_abs_gt_10ft",
+      "observed": 0.008,
+      "rep_q05": 0.011,
+      "rep_median": 0.012,
+      "rep_q95": 0.013,
+      "p_value": 1.0
+    },
+    {
+      "statistic": "lag1_spearman",
+      "observed": 0.137,
+      "rep_q05": 0.184,
+      "rep_median": 0.194,
+      "rep_q95": 0.204,
+      "p_value": 1.0
+    }
+  ]
+}

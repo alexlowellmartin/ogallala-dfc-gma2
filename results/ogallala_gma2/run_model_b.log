@@ -1,0 +1,99 @@
+[gma2] fit ...
+  [full] 45101 changes, 2669 wells; compiled in 35s; sampling ...
+  [full] done in 4113s; divergences 4; max R-hat 1.014; min ESS 424
+  fit done in 4133s
+[gma2] fit done in 4133s
+[gma2] q1 ...
+  Q1: GMA 2 drawdown 2021->2026: 2.98 ft [2.84, 3.11] vs path 4.00; P(on path) 1.000 (on path)
+  q1 done in 5s
+[gma2] q1 done in 5s
+[gma2] ppc ...
+  ppc: 45101 changes, 400 draws
+  ppc: elpd_loo -83184 (SE 265), p_loo 3258, Pareto k > 0.7: 1
+  ppc: in-sample coverage 50% 0.552, 90% 0.897; 36 of 62 statistics with p outside [0.025, 0.975]
+[gma2] ppc done in 29s
+[gma2] v3 ...
+  V3 2018: model -0.42 [-0.48, -0.37], raw wells -0.39, HPWD -0.16
+  V3 2020: model -0.51 [-0.56, -0.46], raw wells -0.58, HPWD -0.62
+  V3 2021: model -1.08 [-1.13, -1.02], raw wells -1.38, HPWD -1.33
+  v3 done in 5s
+[gma2] v3 done in 5s
+[gma2] v1 ...
+  [forward] 32810 changes, 2495 wells; compiled in 25s; sampling ...
+  [forward] done in 2612s; divergences 0; max R-hat 1.016; min ESS 647
+  v1_forward: model CRPS 1.960, cover90 0.914; best baseline last value + mean annual change CRPS 2.289; pass=True
+  v1 done in 2630s
+[gma2] v1 done in 2630s
+[gma2] v1b ...
+  [forward_extra] 21971 changes, 2272 wells; compiled in 24s; sampling ...
+  [forward_extra] done in 1070s; divergences 0; max R-hat 1.023; min ESS 276
+  v1b_forward_extra: model CRPS 2.559, cover90 0.906; best baseline last value (random walk) CRPS 2.532; pass=False
+  v1b done in 1084s
+[gma2] v1b done in 1084s
+[gma2] v2 ...
+  [cv0] 34214 changes, 2042 wells; compiled in 25s; sampling ...
+  [cv0] done in 1987s; divergences 0; max R-hat 1.035; min ESS 199
+  V2 fold 0: 10534 changes, cover90 0.865
+  [cv1] 36112 changes, 2121 wells; compiled in 24s; sampling ...
+  [cv1] done in 1910s; divergences 0; max R-hat 1.027; min ESS 279
+  V2 fold 1: 8463 changes, cover90 0.842
+  [cv2] 37384 changes, 2187 wells; compiled in 25s; sampling ...
+  [cv2] done in 2369s; divergences 2; max R-hat 1.030; min ESS 189
+  V2 fold 2: 7136 changes, cover90 0.902
+  [cv3] 37454 changes, 2204 wells; compiled in 25s; sampling ...
+  [cv3] done in 1813s; divergences 0; max R-hat 1.030; min ESS 159
+  V2 fold 3: 7132 changes, cover90 0.871
+  [cv4] 35240 changes, 2122 wells; compiled in 25s; sampling ...
+  [cv4] done in 1522s; divergences 0; max R-hat 1.050; min ESS 102
+  V2 fold 4: 9314 changes, cover90 0.858
+  v2 done in 9672s
+[gma2] v2 done in 9672s
+[gma2] v4 ...
+  [dropout] 46811 changes, 2669 wells; compiled in 23s; sampling ...
+  [dropout] done in 4268s; divergences 0; max R-hat 1.020; min ESS 390
+  V4: 182 wells imputed; GMA 2 drawdown 3.24 ft, P(on path) 1.000
+  v4 done in 4286s
+[gma2] v4 done in 4286s
+[gma2] v5 ...
+  V5 surrogate full network: drawdown 3.06 +/- 0.07 ft; MCMC 2.98 [2.84, 3.11] (25s)
+  V5 replicate 0 budget 100 done (131s)
+  V5 replicate 0 budget 200 done (287s)
+  V5 replicate 0 budget 400 done (576s)
+  V5 replicate 0 budget 800 done (1144s)
+  V5 replicate 1 budget 100 done (1252s)
+  V5 replicate 1 budget 200 done (1410s)
+  V5 replicate 1 budget 400 done (1705s)
+  V5 replicate 1 budget 800 done (2274s)
+  V5 replicate 2 budget 100 done (2381s)
+  V5 replicate 2 budget 200 done (2540s)
+  V5 replicate 2 budget 400 done (2835s)
+  V5 replicate 2 budget 800 done (3403s)
+  V5 replicate 3 budget 100 done (3512s)
+  V5 replicate 3 budget 200 done (3671s)
+  V5 replicate 3 budget 400 done (3970s)
+  V5 replicate 3 budget 800 done (4545s)
+  V5 replicate 4 budget 100 done (4654s)
+  V5 replicate 4 budget 200 done (4814s)
+  V5 replicate 4 budget 400 done (5112s)
+  V5 replicate 4 budget 800 done (5691s)
+  V5 replicate 5 budget 100 done (5800s)
+  V5 replicate 5 budget 200 done (5960s)
+  V5 replicate 5 budget 400 done (6258s)
+  V5 replicate 5 budget 800 done (6832s)
+  V5 replicate 6 budget 100 done (6942s)
+  V5 replicate 6 budget 200 done (7102s)
+  V5 replicate 6 budget 400 done (7401s)
+  V5 replicate 6 budget 800 done (7979s)
+  V5 replicate 7 budget 100 done (8088s)
+  V5 replicate 7 budget 200 done (8247s)
+  V5 replicate 7 budget 400 done (8544s)
+  V5 replicate 7 budget 800 done (9118s)
+  V5 replicate 8 budget 100 done (9227s)
+  V5 replicate 8 budget 200 done (9387s)
+  V5 replicate 8 budget 400 done (9685s)
+  V5 replicate 8 budget 800 done (10259s)
+  V5 replicate 9 budget 100 done (10368s)
+  V5 replicate 9 budget 200 done (10528s)
+  V5 replicate 9 budget 400 done (10825s)
+  V5 replicate 9 budget 800 done (11400s)
+[gma2] v5 done in 11402s

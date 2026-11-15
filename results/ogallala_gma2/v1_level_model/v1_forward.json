@@ -1,0 +1,29 @@
+{
+  "n_test": 11392,
+  "n_wells_test": 1831,
+  "n_test_excluded_new_wells": 992,
+  "model_crps": 3.159814630267127,
+  "model_cover_90": 0.6975948033707865,
+  "best_baseline": "last value + mean annual change",
+  "best_baseline_crps": 2.2885531611788803,
+  "crps_improvement_pct": -38.070405523787,
+  "criterion_coverage": "0.85 <= cover_90 <= 0.95",
+  "criterion_crps": "model CRPS at least 10% below the best baseline",
+  "pass_coverage": false,
+  "pass_crps": false,
+  "diagnostics": {
+    "seconds": 2780.6,
+    "divergences": 0,
+    "rhat_max_scalar": 1.01,
+    "ess_bulk_min_scalar": 500.0,
+    "rhat_max_all": 1.7404075645393517,
+    "ess_bulk_min_all": 6.1473758400183165,
+    "n_obs": 35405,
+    "n_wells": 2495,
+    "winters": [
+      2000,
+      2019
+    ]
+  },
+  "pass": false
+}

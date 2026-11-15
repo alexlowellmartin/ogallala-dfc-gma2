@@ -1,0 +1,19 @@
+{
+  "n_changes": 42579,
+  "n_wells": 2663,
+  "crps": 1.043582909270994,
+  "cover_90": 0.8662016487000634,
+  "rmse": 2.0832683086920976,
+  "criterion": "0.85 <= cover_90 <= 0.95",
+  "pass": true,
+  "by_fold": [
+    0.865,
+    0.842,
+    0.902,
+    0.871,
+    0.858
+  ],
+  "reference": "winter mean of other blocks, normal",
+  "reference_crps": 1.0875215692674964,
+  "reference_cover_90": 0.9114821860541582
+}

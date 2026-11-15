@@ -1,0 +1,5 @@
+[gma2] ppc ...
+  ppc: 45101 changes, 400 draws
+  ppc: elpd_loo -84929 (SE 269), p_loo 3465, Pareto k > 0.7: 1
+  ppc: in-sample coverage 50% 0.554, 90% 0.895; 43 of 62 statistics with p outside [0.025, 0.975]
+[gma2] ppc done in 31s
