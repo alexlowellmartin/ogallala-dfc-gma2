@@ -1,13 +1,15 @@
 # ogallala-dfc-gma2
 
 **Is the Ogallala aquifer in Texas Groundwater Management Area 2 declining no faster than
-the schedule its groundwater districts adopted, how sure can we be, and how much monitoring
+the schedule its groundwater districts set, how sure can we be, and how much monitoring
 does it take to know?**
 
-Texas groundwater districts adopt *desired future conditions* (DFCs): legal targets for how
-far water levels may fall over decades. In GMA 2, the 23 counties of the Southern High Plains
-around Lubbock, the 2026 DFC allows the Ogallala's area-average water level to fall 23 ft
-between 2020 and 2080, 8 ft of it in the first decade. This repository tests that schedule
+Texas groundwater districts adopt *desired future conditions* (DFCs): legal targets for the
+condition of an aquifer at a future date, set jointly by the districts in each groundwater
+management area every five years (Texas Water Code §36.108). In GMA 2, the 23 counties of the
+Southern High Plains around Lubbock, the target is a decline: the 2026 DFC (proposed March 25,
+2026) allows the Ogallala's area-average water level to fall 23 ft between 2020 and 2080, 8 ft
+of it in the first decade. This repository tests that schedule
 against public monitoring data with a Bayesian spatio-temporal model, checks the model
 against criteria fixed before it was fitted, and replays 20 winters of monitoring to find out
 how many wells the answer needs. Every failure and every change of plan is kept in the record.
@@ -23,13 +25,14 @@ schedule, with probability above 0.999.**
 
 ![GMA 2 drawdown since winter 2021 against the DFC path](results/ogallala_gma2/figures/q1_trajectory.png)
 
-- **The schedule matters as much as the water.** Against the previous DFC (2016: 23-27 ft
-  from 2012 to 2070), the same water levels are behind an even pace: 7.1 ft since 2012
+- **The schedule matters as much as the water.** Against the 2016 DFC (23-27 ft from 2012
+  to 2070; the 2021 round kept its approach and extended it to 2080), the same water levels are behind an even pace: 7.1 ft since 2012
   against 5.2-6.1 ft. The 2026 DFC restarts from the 2020 level and front-loads its decline,
   but ends near the same place by 2070 (about 25 ft since 2012). The aquifer has fallen about
   0.67 ft/yr since 2000; the 2026 schedule averages 0.3 ft/yr after 2030.
 - **Counties differ.** Terry, Lynn and Martin, in the south, are beyond their county values
-  (2.0-2.5 ft allowed for 2021-2026). The heavily irrigated north (Castro, Hale, Lamb)
+  (2.0-2.5 ft allowed for 2021-2026). The DFC itself is one GMA-wide number; the county values
+  are the simulated drawdowns from the model run behind it (explanatory report, Table 1). The heavily irrigated north (Castro, Hale, Lamb)
   declines fastest but within much larger allowances (6.5-9.5 ft). Ten counties are within
   their allowance and ten cannot be called either way, Gaines and Parmer among them.
 - **A plain average of wells is biased.** Wells cluster where pumping is heaviest, so the

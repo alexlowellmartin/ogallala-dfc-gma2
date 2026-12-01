@@ -26,7 +26,8 @@ district. It replaced the constant-noise model A after the posterior predictive 
 results are kept in `results/ogallala_gma2/model_a_constant_noise/`.
 
 What "on path" means: the area-average decline since 2020 is smaller than the schedule the
-districts adopted. It says nothing about whether that schedule is the right one.
+districts proposed in March 2026 (final adoption was on the October 20, 2026 agenda; the GMA 2
+site still listed it as proposed in late November). It says nothing about whether that schedule is the right one.
 
 ### The call depends on which DFC is applied
 
@@ -41,7 +42,10 @@ the sources used give only its end totals.
 
 ![Counties](../results/ogallala_gma2/figures/q1_counties.png)
 
-Against the county values of the 2026 DFC (2030 value, scaled linearly to winter 2026):
+Against the county values in the 2026 explanatory report's Table 1 (2030 value, scaled linearly
+to winter 2026). The DFC itself is one GMA-wide number; these county values are the simulated
+drawdowns from the model run behind it (Scenario 23), which the districts compare with
+monitoring data in their management plans:
 
 - **Beyond their path (P(on path) < 0.10):** Terry (3.4 ft vs 2.5, P < 0.001), Lynn (3.2 vs
   2.0, P < 0.001), Martin (2.9 vs 2.0, P = 0.03).
